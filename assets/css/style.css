@@ -108,7 +108,7 @@ details.faq p{color:var(--testo2);margin:12px 0 0}
   .largo{grid-column:auto}
   .nav{gap:14px}
   .nav a{font-size:14px}
-  .logo-sf{width:56px}
+  .logo-sf{height:44px}
   .logo .nome{font-size:22px}
   .titolo-sezione{font-size:32px}
 }
